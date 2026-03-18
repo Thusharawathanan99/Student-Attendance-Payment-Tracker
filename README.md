@@ -80,3 +80,4 @@ Preview frontend build:
 
 - `.env` files are ignored by git via `.gitignore`.
 - If `MONGO_URI` is missing, the backend still starts, but DB features won’t work.
+- Windows note: if your project folder name contains `&` (like `Student Attendance & Payment Tracker`), `npm run <script>` can fail under the default `cmd.exe` runner. Fix by renaming the folder (recommended) or running `npm config set script-shell powershell.exe`.
